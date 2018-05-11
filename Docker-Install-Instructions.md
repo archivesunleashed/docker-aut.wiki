@@ -1,6 +1,6 @@
 # Docker Install Instructions
 
-By Samantha Fritz (Archives Unleashed, University of Waterloo)
+By [Samantha Fritz](https://github.com/SamFritz) (Archives Unleashed, University of Waterloo)
 
 This quick guide will walk through how to install Docker for Mac users
 
